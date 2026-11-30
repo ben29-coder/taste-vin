@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "source": "Google Trends",
   "measure": "interet_de_recherche",
   "countries": {
@@ -11,72 +11,30 @@
           100
         ],
         [
-          "Bourgogne",
-          42
-        ],
-        [
-          "Prosecco",
-          9
-        ],
-        [
-          "Chardonnay",
-          4
-        ],
-        [
           "Pinot Noir",
-          3
+          2
+        ],
+        [
+          "Sauvignon Blanc",
+          1
+        ],
+        [
+          "Cabernet Sauvignon",
+          0
+        ],
+        [
+          "Bordeaux",
+          0
         ]
       ]
     },
     "italie": {
       "granularity": "pays",
-      "top": [
-        [
-          "Champagne",
-          100
-        ],
-        [
-          "Chianti",
-          67
-        ],
-        [
-          "Prosecco",
-          63
-        ],
-        [
-          "Barolo",
-          61
-        ],
-        [
-          "Chardonnay",
-          11
-        ]
-      ]
+      "top": []
     },
     "espagne": {
       "granularity": "pays",
-      "top": [
-        [
-          "Rioja",
-          100
-        ],
-        [
-          "Champagne",
-          12
-        ],
-        [
-          "Prosecco",
-          1
-        ],
-        [
-          "Merlot",
-          1
-        ],
-        [
-          "Chardonnay",
-          1
-        ]
-      ]
+      "top": []
     },
     "usa": {
       "granularity": "pays",
@@ -91,15 +49,15 @@
         ],
         [
           "Pinot Noir",
-          26
+          25
         ],
         [
-          "Prosecco",
-          22
+          "Sauvignon Blanc",
+          16
         ],
         [
-          "Chardonnay",
-          21
+          "Bordeaux",
+          2
         ]
       ]
     },
@@ -115,43 +73,22 @@
           39
         ],
         [
-          "Sauvignon Blanc",
-          13
+          "Rioja",
+          9
         ],
         [
-          "Malbec",
-          11
+          "Barolo",
+          4
         ],
         [
-          "Merlot",
-          10
+          "Chianti",
+          4
         ]
       ]
     },
     "allemagne": {
       "granularity": "pays",
-      "top": [
-        [
-          "Champagne",
-          100
-        ],
-        [
-          "Prosecco",
-          75
-        ],
-        [
-          "Riesling",
-          74
-        ],
-        [
-          "Chardonnay",
-          52
-        ],
-        [
-          "Merlot",
-          38
-        ]
-      ]
+      "top": []
     },
     "portugal": {
       "granularity": "pays",
@@ -161,20 +98,8 @@
           100
         ],
         [
-          "Malbec",
-          15
-        ],
-        [
-          "Chardonnay",
-          13
-        ],
-        [
-          "Pinot Noir",
-          7
-        ],
-        [
-          "Rioja",
-          7
+          "Bourgogne",
+          4
         ]
       ]
     },
@@ -187,19 +112,19 @@
         ],
         [
           "Champagne",
-          42
-        ],
-        [
-          "Merlot",
-          20
+          58
         ],
         [
           "Riesling",
-          19
+          29
         ],
         [
           "Chardonnay",
-          17
+          16
+        ],
+        [
+          "Merlot",
+          14
         ]
       ]
     },
@@ -207,24 +132,24 @@
       "granularity": "pays",
       "top": [
         [
-          "Rioja",
+          "Malbec",
           100
         ],
         [
-          "Malbec",
-          25
-        ],
-        [
           "Champagne",
-          13
-        ],
-        [
-          "Barolo",
-          4
+          52
         ],
         [
           "Pinot Noir",
-          1
+          6
+        ],
+        [
+          "Chardonnay",
+          5
+        ],
+        [
+          "Cabernet Sauvignon",
+          3
         ]
       ]
     },
@@ -237,19 +162,19 @@
         ],
         [
           "Cabernet Sauvignon",
-          21
+          20
         ],
         [
           "Merlot",
           19
         ],
         [
-          "Malbec",
-          19
-        ],
-        [
           "Rioja",
           14
+        ],
+        [
+          "Chardonnay",
+          13
         ]
       ]
     },
@@ -273,8 +198,8 @@
           29
         ],
         [
-          "Sauvignon Blanc",
-          14
+          "Cabernet Sauvignon",
+          15
         ]
       ]
     },
@@ -287,11 +212,11 @@
         ],
         [
           "Pinot Noir",
-          36
+          37
         ],
         [
           "Chardonnay",
-          23
+          20
         ],
         [
           "Prosecco",
@@ -299,7 +224,7 @@
         ],
         [
           "Sauvignon Blanc",
-          14
+          13
         ]
       ]
     },
@@ -316,11 +241,11 @@
         ],
         [
           "Sauvignon Blanc",
-          9
+          11
         ],
         [
           "Merlot",
-          7
+          6
         ],
         [
           "Cabernet Sauvignon",
@@ -337,19 +262,19 @@
         ],
         [
           "Chardonnay",
-          14
+          13
         ],
         [
           "Pinot Noir",
           12
         ],
         [
-          "Chianti",
-          10
+          "Bourgogne",
+          9
         ],
         [
-          "Barolo",
-          10
+          "Merlot",
+          9
         ]
       ]
     },
@@ -362,19 +287,19 @@
         ],
         [
           "Bourgogne",
-          14
+          15
         ],
         [
           "Chardonnay",
-          9
+          8
         ],
         [
           "Prosecco",
-          5
+          7
         ],
         [
           "Barolo",
-          3
+          4
         ]
       ]
     },
@@ -386,122 +311,38 @@
           100
         ],
         [
-          "Cabernet Sauvignon",
-          27
-        ],
-        [
-          "Bourgogne",
-          21
-        ],
-        [
-          "Prosecco",
-          17
-        ],
-        [
           "Chardonnay",
+          16
+        ],
+        [
+          "Merlot",
           15
+        ],
+        [
+          "Malbec",
+          7
+        ],
+        [
+          "Riesling",
+          3
         ]
       ]
     },
     "bresil": {
       "granularity": "pays",
-      "top": [
-        [
-          "Malbec",
-          100
-        ],
-        [
-          "Champagne",
-          33
-        ],
-        [
-          "Cabernet Sauvignon",
-          15
-        ],
-        [
-          "Merlot",
-          12
-        ],
-        [
-          "Chardonnay",
-          11
-        ]
-      ]
+      "top": []
     },
     "paysbas": {
       "granularity": "pays",
-      "top": [
-        [
-          "Champagne",
-          100
-        ],
-        [
-          "Chardonnay",
-          49
-        ],
-        [
-          "Bourgogne",
-          18
-        ],
-        [
-          "Prosecco",
-          17
-        ],
-        [
-          "Merlot",
-          16
-        ]
-      ]
+      "top": []
     },
     "suisse": {
       "granularity": "pays",
-      "top": [
-        [
-          "Champagne",
-          100
-        ],
-        [
-          "Prosecco",
-          41
-        ],
-        [
-          "Barolo",
-          19
-        ],
-        [
-          "Merlot",
-          18
-        ],
-        [
-          "Pinot Noir",
-          14
-        ]
-      ]
+      "top": []
     },
     "coreedusud": {
       "granularity": "pays",
-      "top": [
-        [
-          "Champagne",
-          100
-        ],
-        [
-          "Chardonnay",
-          61
-        ],
-        [
-          "Cabernet Sauvignon",
-          56
-        ],
-        [
-          "Barolo",
-          40
-        ],
-        [
-          "Pinot Noir",
-          35
-        ]
-      ]
+      "top": []
     }
   }
 }
