@@ -12,7 +12,7 @@
         ],
         [
           "Bourgogne",
-          40
+          38
         ],
         [
           "Chardonnay",
@@ -45,7 +45,7 @@
         ],
         [
           "Chianti",
-          51
+          50
         ],
         [
           "Chardonnay",
@@ -62,18 +62,18 @@
         ],
         [
           "Champagne",
-          20
-        ],
-        [
-          "Cabernet Sauvignon",
-          4
+          17
         ],
         [
           "Chardonnay",
-          1
+          2
         ],
         [
           "Prosecco",
+          1
+        ],
+        [
+          "Malbec",
           1
         ]
       ]
@@ -87,7 +87,7 @@
         ],
         [
           "Cabernet Sauvignon",
-          29
+          28
         ],
         [
           "Pinot Noir",
@@ -95,11 +95,11 @@
         ],
         [
           "Prosecco",
-          23
+          22
         ],
         [
           "Chardonnay",
-          20
+          19
         ]
       ]
     },
@@ -112,7 +112,7 @@
         ],
         [
           "Prosecco",
-          45
+          44
         ],
         [
           "Sauvignon Blanc",
@@ -137,19 +137,19 @@
         ],
         [
           "Prosecco",
-          75
+          73
         ],
         [
           "Riesling",
-          72
+          70
         ],
         [
           "Chardonnay",
-          57
+          56
         ],
         [
           "Merlot",
-          38
+          36
         ]
       ]
     },
@@ -162,19 +162,19 @@
         ],
         [
           "Malbec",
-          17
-        ],
-        [
-          "Pinot Noir",
-          10
+          16
         ],
         [
           "Rioja",
-          9
+          8
+        ],
+        [
+          "Pinot Noir",
+          8
         ],
         [
           "Chardonnay",
-          9
+          7
         ]
       ]
     },
@@ -187,19 +187,19 @@
         ],
         [
           "Champagne",
-          49
+          55
         ],
         [
           "Riesling",
-          21
+          34
         ],
         [
           "Chardonnay",
-          17
+          18
         ],
         [
           "Merlot",
-          14
+          15
         ]
       ]
     },
@@ -216,11 +216,11 @@
         ],
         [
           "Champagne",
-          17
+          16
         ],
         [
           "Barolo",
-          3
+          4
         ],
         [
           "Pinot Noir",
@@ -236,20 +236,20 @@
           100
         ],
         [
-          "Merlot",
-          29
-        ],
-        [
           "Cabernet Sauvignon",
-          24
+          27
         ],
         [
-          "Rioja",
-          15
+          "Merlot",
+          27
         ],
         [
           "Malbec",
-          15
+          17
+        ],
+        [
+          "Chardonnay",
+          16
         ]
       ]
     },
@@ -266,7 +266,7 @@
         ],
         [
           "Chardonnay",
-          32
+          33
         ],
         [
           "Pinot Noir",
@@ -274,7 +274,7 @@
         ],
         [
           "Cabernet Sauvignon",
-          15
+          16
         ]
       ]
     },
@@ -287,19 +287,19 @@
         ],
         [
           "Pinot Noir",
-          38
+          39
         ],
         [
           "Prosecco",
-          22
+          21
         ],
         [
           "Chardonnay",
-          18
+          21
         ],
         [
           "Sauvignon Blanc",
-          13
+          19
         ]
       ]
     },
@@ -312,18 +312,18 @@
         ],
         [
           "Merlot",
-          9
+          10
         ],
         [
           "Chardonnay",
-          9
+          10
         ],
         [
           "Sauvignon Blanc",
           8
         ],
         [
-          "Cabernet Sauvignon",
+          "Prosecco",
           4
         ]
       ]
@@ -340,16 +340,16 @@
           14
         ],
         [
-          "Merlot",
+          "Bourgogne",
           13
         ],
         [
           "Pinot Noir",
-          13
+          12
         ],
         [
-          "Cabernet Sauvignon",
-          12
+          "Chianti",
+          10
         ]
       ]
     },
@@ -366,15 +366,15 @@
         ],
         [
           "Chardonnay",
-          8
+          9
         ],
         [
           "Prosecco",
-          7
+          8
         ],
         [
           "Barolo",
-          3
+          4
         ]
       ]
     },
@@ -387,18 +387,18 @@
         ],
         [
           "Prosecco",
-          22
-        ],
-        [
-          "Cabernet Sauvignon",
-          19
+          23
         ],
         [
           "Bourgogne",
+          19
+        ],
+        [
+          "Cabernet Sauvignon",
           18
         ],
         [
-          "Merlot",
+          "Chardonnay",
           15
         ]
       ]
@@ -412,19 +412,19 @@
         ],
         [
           "Champagne",
-          34
+          35
         ],
         [
           "Cabernet Sauvignon",
-          14
+          15
         ],
         [
           "Merlot",
-          10
+          11
         ],
         [
           "Chardonnay",
-          9
+          10
         ]
       ]
     },
@@ -437,7 +437,7 @@
         ],
         [
           "Chardonnay",
-          44
+          43
         ],
         [
           "Prosecco",
@@ -462,15 +462,15 @@
         ],
         [
           "Prosecco",
-          36
+          35
         ],
         [
           "Merlot",
-          19
+          16
         ],
         [
           "Barolo",
-          16
+          13
         ],
         [
           "Pinot Noir",
@@ -487,19 +487,19 @@
         ],
         [
           "Chardonnay",
-          32
+          38
         ],
         [
           "Cabernet Sauvignon",
-          31
+          34
         ],
         [
           "Pinot Noir",
-          26
+          28
         ],
         [
-          "Riesling",
-          20
+          "Bourgogne",
+          23
         ]
       ]
     }
